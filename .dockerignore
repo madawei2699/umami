@@ -5,3 +5,9 @@ Dockerfile
 .DS_Store
 node_modules
 .idea
+# Runtime credentials are never needed in the Docker build.
+.env
+.env.*
+*.pem
+*.key
+fly.toml
