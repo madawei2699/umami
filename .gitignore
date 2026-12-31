@@ -42,3 +42,6 @@ yarn-error.log*
 
 *.dev.yml
 
+
+# Local Fly app configuration (template is versioned separately)
+fly.toml
